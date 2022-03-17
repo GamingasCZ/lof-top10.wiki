@@ -1,6 +1,8 @@
 ## Javascript
 ## PHP
-`secrets.php` - The most important file
+### secrets.php
+
+The most important file
 
 This file gets used by all other files as it contains all login credentials for the database. Also contains useful functions. If you are planning on hosting a copy of the site, a file called `php/secretsTemplate.php` needs to be filled in and then renamed to `secrets.php`.
 
@@ -18,7 +20,9 @@ The same parameters must always create the same password.
 
 As the passwords are not stored on the servers, you can take locally run this function with the necessary parameters to get the password of a list. 
 
-``
+`sanitizeInput` - Used for preventing cross-site scripting. It tries to remove all tags.
+
+`doRequest` - Executes a given SQL query template and returns the output of the query. Used to prevent SQL injection.
 
 ***
 
