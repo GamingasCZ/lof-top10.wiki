@@ -10,8 +10,12 @@ Here, you'll find out about:
 The root directory contains all HTML files.
 
 `images` contains all of the site's images
+
 `js` and `php` contain all the code
+
 `assets` contain all the CSS and font files
+
+`parts` contain snippets of HTML code that get used throughout the site
 
 # List structure
 Lists are stored as a JSON with a very simple to understand structure.
