@@ -1,5 +1,7 @@
 # Welcome to the GD Lists documentation!
 
+## Note that the wiki is extremely unfinished!!
+
 Here, you'll find out about:
 * the inner workings of the site
 * how to host your own instance
